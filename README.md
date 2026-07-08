@@ -39,6 +39,12 @@ A machine learning and data mining project focused on classification, clustering
 ### Business Process Modelling
 Academic consulting-oriented project focused on modelling HR business processes using BPMN, ArchiMate, CRUD matrices, and system analysis.
 
+### SQL Business Queries
+A collection of SQL exercises and business-oriented queries focused on data extraction, filtering, joins, aggregation and reporting.
+
+### Frontend and Backend Academic Projects
+Academic projects involving frontend, backend, Java, HTML, CSS and low-code development.
+
 ## Contact
 
 - LinkedIn: [[Your LinkedIn URL]](https://www.linkedin.com/in/afonso-cartaxo-a43555295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
