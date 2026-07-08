@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Afonso Cartaxo
 
-<!--
-**Cartaxo68911/Cartaxo68911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a degree in Informatics and Business Management from ISCTE.
 
-Here are some ideas to get you started:
+My main interests are IT Consulting, Business Analytics, Data Analysis, and Frontend/Backend Development. I enjoy building solutions that combine technology, business processes, and data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Main Areas of Interest
+- IT Consulting
+- Business Analytics
+- Data Analysis
+- Risk Management
+- Frontend and Backend Development
+- Process Modelling and Digital Transformation
+
+## Technical Skills
+- SQL
+- Power BI
+- Excel
+- Python
+- Java
+- React / Next.js
+- FastAPI
+- Supabase
+- OutSystems
+- HTML / CSS
+- BPMN / ArchiMate
+
+## Featured Projects
+
+### Krondle — SaaS Appointment and Business Analytics Platform
+A SaaS platform designed for service-based businesses such as barbershops, beauty salons, and clinics. The project includes appointment management, staff management, services configuration, availability management, and business analytics dashboards.
+
+### Business Analytics Dashboards
+Dashboards focused on KPI analysis, reporting, business performance monitoring, and decision support.
+
+### Data Mining Project
+A machine learning and data mining project focused on classification, clustering, model evaluation, and business interpretation of results.
+
+### Business Process Modelling
+Academic consulting-oriented project focused on modelling HR business processes using BPMN, ArchiMate, CRUD matrices, and system analysis.
+
+## Contact
+
+- LinkedIn: [[Your LinkedIn URL]](https://www.linkedin.com/in/afonso-cartaxo-a43555295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- Email: ahcos@iscte-iul.pt
